@@ -22,4 +22,3 @@
    - Click **Review + create** and then **Create**.
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/44aefda0-a373-4682-b1dd-3ddf6e3a94c7">
-

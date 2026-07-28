@@ -120,5 +120,3 @@ graph TD;
         ```sh
         terraform destroy -var-file terraform.tfvars
         ```
-
-

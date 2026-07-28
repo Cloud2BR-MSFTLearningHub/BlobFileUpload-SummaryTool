@@ -47,8 +47,3 @@
 - Once the Function App is created, navigate to it in the Azure portal.
 - Select `Functions` from the left-hand menu, then click `+ Add` to create a new function.
 - Choose a template (e.g., HTTP trigger) and configure the function settings.
-
-
-
-
-

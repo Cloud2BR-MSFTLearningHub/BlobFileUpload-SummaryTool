@@ -1,4 +1,6 @@
-site/# Local .terraform directories
+site/
+
+# Local .terraform directories
 **/.terraform/*
 **/.terraform
 *lock.hcl

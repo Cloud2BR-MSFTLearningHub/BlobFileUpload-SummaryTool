@@ -31,5 +31,3 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/884eddc1-502b-428e-9f52-7143304015f2" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 700px;"/>
 </div>
-
-

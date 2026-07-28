@@ -55,4 +55,3 @@
 - Review your settings and click `Create` to deploy the resource.
 
     <img width="550" alt="image" src="https://github.com/user-attachments/assets/08335330-e9f5-455b-be22-6b938b979d99">
-

@@ -54,4 +54,3 @@ Within the Storage Account, create a Blob Container to store your PDFs.
 > If you plan to use access keys, please ensure that the setting "Allow storage account key access" is enabled. When this setting is disabled, any requests to the account authorized with Shared Key, including shared access signatures (SAS), will be denied. Click [here to learn more](https://learn.microsoft.com/en-us/azure/storage/common/shared-key-authorization-prevent?tabs=portal)
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/b375dca8-9abf-4555-975b-b888dcc68988" />
-
