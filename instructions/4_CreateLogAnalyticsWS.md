@@ -1,18 +1,8 @@
-# Step 4: Create a Log Analytics workspace in Azure
-
-Costa Rica
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
-------------------------------------------
+# Step 4: Create a Log Analytics Workspace in Azure
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/a9499c37-b9c3-48f5-8cc8-7b612cff4d96" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 400px;"/>
 </div>
-
 1. `Sign in to Azure Portal`: Go to the Azure portal and sign in with your Azure account.
 2. `Search for Log Analytics`: In the search bar at the top, type `Log Analytics` and select `Log Analytics workspaces` from the list.
 
@@ -42,10 +32,4 @@ Last updated: 2026-04-07
   <img src="https://github.com/user-attachments/assets/884eddc1-502b-428e-9f52-7143304015f2" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 700px;"/>
 </div>
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
 

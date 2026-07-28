@@ -1,0 +1,1 @@
+--8<-- "instructions/2_CreateBlobStorage.md"

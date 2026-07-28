@@ -1,14 +1,5 @@
 # Step 3: Set Up AI Services
 
-Costa Rica
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
-------------------------------------------
-
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d540dea3-a2e2-4095-9f21-fe0b9b2808db" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 400px;"/>
 </div>
@@ -63,11 +54,5 @@ Last updated: 2026-04-07
    - **Pricing Tier**: Choose the pricing tier that fits your needs (e.g., Standard S0).
 - Review your settings and click `Create` to deploy the resource.
 
-     <img width="550" alt="image" src="https://github.com/user-attachments/assets/08335330-e9f5-455b-be22-6b938b979d99">
+    <img width="550" alt="image" src="https://github.com/user-attachments/assets/08335330-e9f5-455b-be22-6b938b979d99">
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->

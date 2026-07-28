@@ -1,15 +1,6 @@
 # E2E (End to End) Workflow: Overview 
 
-Costa Rica
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
-------------------------------------------
-
-<details>
+<details markdown="1">
 <summary><b>List of references</b> (Click to expand)</summary>
 
 - [Quickstart: Azure AI Vision v3.2 GA Read](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/quickstarts-sdk/client-library?tabs=windows%2Cvisual-studio&pivots=programming-language-python)
@@ -22,7 +13,7 @@ Last updated: 2026-04-07
 
 </details>
 
-<details>
+<details markdown="1">
 <summary><b>List of Contents</b> (Click to expand)</summary>
 
 - [Workflow](#workflow)
@@ -74,9 +65,3 @@ graph TD
   <img src="https://github.com/user-attachments/assets/beaa73fb-e677-48d9-a3d9-a4367c3d7974" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 700px;"/>
 </div>
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->

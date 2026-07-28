@@ -1,0 +1,1 @@
+--8<-- "instructions/4_CreateLogAnalyticsWS.md"

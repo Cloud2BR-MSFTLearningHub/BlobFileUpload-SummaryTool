@@ -1,0 +1,1 @@
+--8<-- "instructions/1_CreateRG.md"

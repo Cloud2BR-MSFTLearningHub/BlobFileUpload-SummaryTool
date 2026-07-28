@@ -1,0 +1,1 @@
+--8<-- "instructions/6_SetupFunctionApp.md"

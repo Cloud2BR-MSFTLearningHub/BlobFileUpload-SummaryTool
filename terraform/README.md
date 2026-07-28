@@ -1,21 +1,12 @@
 # Terraform deployment for Azure resources required for this use case
 
-Costa Rica
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
-------------------------------------------
-
 > Terraform templates to deploy an Azure-based automated file processing and summary generation tool. The solution includes:
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/51809c83-47b5-44e0-b170-b7f22cd15975" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 700px;"/>
 </div>
 
-<details>
+<details markdown="1">
 <summary><b>Table of Content </b> (Click to expand)</summary>
 
 - [Overview](#overview)
@@ -70,8 +61,8 @@ graph TD;
     C -->|Delete Resource if needed| F[terraform destroy]
 ```
 
-> [!IMPORTANT]
-> Please modify `terraform.tfvars` with your information. Then run the following flow:
+> **Important**
+> Modify `terraform.tfvars` with your information, then run the following flow.
 
 1. **Login to Azure**: This command logs you into your Azure account. It opens a browser window where you can enter your Azure credentials. Once logged in, you can manage your Azure resources from the command line.
 
@@ -106,7 +97,6 @@ graph TD;
         ```sh
         terraform plan -var-file terraform.tfvars
         ```
-
         <div align="center">
           <img src="https://github.com/user-attachments/assets/1cd5e195-9441-4a4e-ba7a-0ef046370834" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
         </div>
@@ -131,10 +121,4 @@ graph TD;
         terraform destroy -var-file terraform.tfvars
         ```
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
 

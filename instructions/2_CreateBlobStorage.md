@@ -1,14 +1,5 @@
 # Step 2: Set Up Azure Blob Storage
 
-Costa Rica
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
-------------------------------------------
-
 <div align="center">
   <img src="https://github.com/user-attachments/assets/a03041f5-ddde-4315-b2ce-3a4048e368bc" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 400px;"/>
 </div>
@@ -64,9 +55,3 @@ Within the Storage Account, create a Blob Container to store your PDFs.
 
 <img width="550" alt="image" src="https://github.com/user-attachments/assets/b375dca8-9abf-4555-975b-b888dcc68988" />
 
-<!-- START BADGE -->
-<div align="center">
-     <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->

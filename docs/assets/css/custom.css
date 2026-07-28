@@ -1,0 +1,35 @@
+:root {
+  --azure-navy: #0f2740;
+  --azure-blue: #0078d4;
+  --azure-blue-hover: #005a9e;
+}
+
+.md-header {
+  background-color: var(--azure-navy);
+}
+
+.md-tabs {
+  background-color: var(--azure-blue);
+}
+
+.md-typeset a {
+  color: var(--azure-blue-hover);
+}
+
+.md-typeset img {
+  display: block;
+  height: auto;
+  margin: 1rem auto;
+  max-width: 100%;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+@media screen and (min-width: 1220px) {
+  .md-grid {
+    max-width: 76rem;
+  }
+}

@@ -1,14 +1,5 @@
 # Step 1: Creating a Resource Group in the Azure Portal 
 
-Costa Rica
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: 2026-04-07
-
-------------------------------------------
-
 > An Azure `Resource Group` is a `container that holds related resources for an Azure solution`.
 > It can include all the resources for the solution or only those you want to manage as a group.
 > Typically, resources that share the same lifecycle are added to the same resource group, allowing for easier deployment, updating, and deletion as a unit.
@@ -32,9 +23,3 @@ Last updated: 2026-04-07
 
         <img width="550" alt="image" src="https://github.com/user-attachments/assets/44aefda0-a373-4682-b1dd-3ddf6e3a94c7">
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-1282-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
