@@ -64,59 +64,65 @@ graph TD;
 > **Important**
 > Modify `terraform.tfvars` with your information, then run the following flow.
 
-1. **Login to Azure**: This command logs you into your Azure account. It opens a browser window where you can enter your Azure credentials. Once logged in, you can manage your Azure resources from the command line.
+### 1. Log in to Azure
 
-    ```sh
-    cd ./terraform/src/
-    ```
+This command logs you into your Azure account. It opens a browser window where you can enter your Azure credentials. Once logged in, you can manage your Azure resources from the command line.
 
-    ```sh
-    az login
-    ```
+```sh
+cd ./terraform/src/
+az login
+```
 
-    <div align="center">
-      <img src="https://github.com/user-attachments/assets/caed0c96-2a3e-4e1a-a788-b1b43b8d5939" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
-    </div>
-    
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/caed0c96-2a3e-4e1a-a788-b1b43b8d5939" alt="Azure CLI sign-in" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
+</div>
 
-2. **Initialize Terraform**: Initializes the working directory containing the Terraform configuration files. It downloads the necessary provider plugins and sets up the backend for storing the state.
+### 2. Initialize Terraform
 
-    ```sh
-    terraform init
-    ```
+Initialize the working directory containing the Terraform configuration files. This downloads the required provider plugins and sets up the state backend.
 
-    <div align="center">
-      <img src="https://github.com/user-attachments/assets/8b4c3960-b9f6-44dc-8325-f58ef15eb1dc" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
-    </div>
+```sh
+terraform init
+```
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/8b4c3960-b9f6-44dc-b8325-f58ef15eb1dc" alt="Terraform initialization" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
+</div>
 
-3. **Terraform Provisioning Stage**: 
+### 3. Provision infrastructure
 
-   - **Review**: Creates an execution plan, showing what actions Terraform will take to achieve the desired state defined in your configuration files. It uses the variable values specified in `terraform.tfvars`.
+#### Review the plan
 
-        ```sh
-        terraform plan -var-file terraform.tfvars
-        ```
-        <div align="center">
-          <img src="https://github.com/user-attachments/assets/1cd5e195-9441-4a4e-ba7a-0ef046370834" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
-        </div>
+Create an execution plan that shows the changes Terraform will make using the values in `terraform.tfvars`.
 
-   - **Order Now**: Applies the changes required to reach the desired state of the configuration. It prompts for confirmation before making any changes. It also uses the variable values specified in `terraform.tfvars`.
+```sh
+terraform plan -var-file terraform.tfvars
+```
 
-        ```sh
-        terraform apply -var-file terraform.tfvars
-        ```
-  
-       <div align="center">
-          <img src="https://github.com/user-attachments/assets/81f79658-c35f-465a-98e8-55da2b1561fa" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
-        </div>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1cd5e195-9441-4a4e-ba7a-0ef046370834" alt="Terraform plan" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
+</div>
 
-       <div align="center">
-          <img src="https://github.com/user-attachments/assets/7fb56136-a1cf-45dc-b96c-6b0f9312ca19" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
-        </div>
+#### Apply the configuration
 
-   - **Remove**: Destroys the infrastructure managed by Terraform. It prompts for confirmation before deleting any resources. It also uses the variable values specified in `terraform.tfvars`.
-    
-        ```sh
-        terraform destroy -var-file terraform.tfvars
-        ```
+Apply the changes required to reach the configured state. Terraform prompts for confirmation before making changes and uses the values in `terraform.tfvars`.
+
+```sh
+terraform apply -var-file terraform.tfvars
+```
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/81f79658-c35f-465a-98e8-55da2b1561fa" alt="Terraform apply confirmation" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
+</div>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7fb56136-a1cf-45dc-b96c-6b0f9312ca19" alt="Terraform apply result" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
+</div>
+
+#### Remove the infrastructure
+
+Destroy the infrastructure managed by Terraform when it is no longer needed. Terraform prompts for confirmation and uses the values in `terraform.tfvars`.
+
+```sh
+terraform destroy -var-file terraform.tfvars
+```
