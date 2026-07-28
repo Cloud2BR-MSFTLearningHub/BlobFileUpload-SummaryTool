@@ -7,6 +7,8 @@ repo_name: Cloud2BR-MSFTLearningHub/BlobFileUpload-SummaryTool
 theme:
   name: material
   language: en
+  logo: https://avatars.githubusercontent.com/u/195347873?v=4
+  favicon: https://avatars.githubusercontent.com/u/195347873?v=4
   features:
     - navigation.sections
     - navigation.expand
