@@ -86,7 +86,7 @@ terraform init
 ```
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/8b4c3960-b9f6-44dc-b8325-f58ef15eb1dc" alt="Terraform initialization" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
+  <img src="https://github.com/user-attachments/assets/8b4c3960-b9f6-44dc-8325-f58ef15eb1dc" alt="Terraform initialization" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px;"/>
 </div>
 
 ### 3. Provision infrastructure
