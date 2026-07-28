@@ -3,6 +3,7 @@ site_description: Deploy an Azure-based automated file processing and summary ge
 site_url: https://cloud2br-msftlearninghub.github.io/BlobFileUpload-SummaryTool/
 repo_url: https://github.com/Cloud2BR-MSFTLearningHub/BlobFileUpload-SummaryTool
 repo_name: Cloud2BR-MSFTLearningHub/BlobFileUpload-SummaryTool
+copyright: Copyright &copy; 2026 <a href="https://github.com/Cloud2BR-MSFTLearningHub" target="_blank" rel="noopener">Cloud2BR OSS - Learning Hub</a>
 
 theme:
   name: material
@@ -15,6 +16,10 @@ theme:
     - navigation.top
     - search.highlight
     - content.code.copy
+  palette:
+    scheme: default
+    primary: blue
+    accent: blue
 
 docs_dir: docs
 site_dir: site
@@ -42,6 +47,13 @@ extra_javascript:
   - assets/js/external-links.js
   - path: assets/js/mermaid.js
     type: module
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Cloud2BR-MSFTLearningHub
+      name: Cloud2BR OSS - Learning Hub
 
 markdown_extensions:
   - admonition
