@@ -21,4 +21,4 @@
    - Enter the Resource Group name (e.g., `RGFileUploadSummary`) and select a region (e.g., `East US 2`). You can add tags if needed.
    - Click **Review + create** and then **Create**.
 
-        <img width="550" alt="image" src="https://github.com/user-attachments/assets/44aefda0-a373-4682-b1dd-3ddf6e3a94c7">
+      <img width="550" alt="Review and create the Azure resource group" src="https://github.com/user-attachments/assets/44aefda0-a373-4682-b1dd-3ddf6e3a94c7">
