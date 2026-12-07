@@ -1,6 +1,11 @@
 # Azure File Upload and Summary Generator - Accelerator
 
-> Provides an example of creating an automated file processing and summary generation tool using Microsoft Azure technologies. It demonstrates how to use Azure AI Services, Azure Blob Storage, Azure Functions, and Python to upload files, search for key values, and generate summaries. The tool supports tabular data in xlsx and csv formats, as well as text data from docs and pdf files. Summaries can be generated in a few formats, including xlsx, csv, and text files.
+> This guide outlines a possible Azure file-processing and summary-generation
+> workflow using Blob Storage, Functions, and AI services. **The repository
+> does not include application code, a deployed blob trigger, parsers, or a
+> summarization implementation.** File formats and outputs shown in the
+> architecture are proposed requirements, not verified supported capabilities.
+> You must build, secure, and test the application separately.
 >
 > **Important**
 > This example is not an official solution guide. For official guidance, support, or more detailed information, refer to [Microsoft Sales and Support](https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=S.HP.SMC-HOME).
@@ -23,8 +28,8 @@ Please follow as described below:
 - If you're choosing the deploying the `infrastructure via Azure Portal`:
     1. Go through [each section](#content) `from the start`.
 - If you're choosing the [Infrastructure via Terraform](https://cloud2br-msftlearninghub.github.io/BlobFileUpload-SummaryTool/terraform/) approach:
-  1. Please follow the [Terraform guide](https://cloud2br-msftlearninghub.github.io/BlobFileUpload-SummaryTool/terraform/) to deploy the necessary Azure resources for the workshop.
-    2. Then, follow each [each section](#content) but `skip creating any resources that you've already deployed with Terraform.`.
+  1. Review the [Terraform guide](https://cloud2br-msftlearninghub.github.io/BlobFileUpload-SummaryTool/terraform/). The existing sample is historical and needs migration before deployment.
+  2. After adapting and validating it, avoid recreating resources already managed by Terraform.
 
 > **Note**
 > About [Infrastructure via Terraform](https://cloud2br-msftlearninghub.github.io/BlobFileUpload-SummaryTool/terraform/), Terraform is an infrastructure as code (IaC) tool that allows you to define and provision your infrastructure using a high-level configuration language. This approach enables source control of the infrastructure itself, allowing you to manage not only the solution code but also the connections and configurations. By using Terraform, you can ensure a consistent and reproducible environment for your deployments, automate infrastructure provisioning, and maintain version control over your infrastructure changes. Also, Microsoft provides other IaC tools such as Bicep and ARM templates. Bicep is a domain-specific language that uses declarative syntax to deploy Azure resources, offering a concise and easy-to-read alternative to JSON-based ARM templates. ARM templates are JSON files that define the infrastructure and configuration for your Azure solution. These tools provide flexibility and options to suit different preferences and requirements for managing Azure resources.

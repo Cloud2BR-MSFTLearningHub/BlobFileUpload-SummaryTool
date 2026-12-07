@@ -1,5 +1,11 @@
 # Step 3: Set Up AI Services
 
+> Select services for the application you build: Document Intelligence can
+> extract document content, but it does not by itself implement the proposed
+> summary workflow. Check region, model availability, data handling, and
+> pricing in the [current documentation](https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview).
+> Portal labels and screenshots below can change.
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d540dea3-a2e2-4095-9f21-fe0b9b2808db" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 400px;"/>
 </div>

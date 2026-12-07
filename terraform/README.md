@@ -1,6 +1,19 @@
 # Terraform deployment for Azure resources required for this use case
 
-> Terraform templates to deploy an Azure-based automated file processing and summary generation tool. The solution includes:
+> **Historical infrastructure sample, not a deployable complete solution.**
+> The configuration uses the deprecated `azurerm_function_app` resource with
+> an AzureRM 4.x constraint and a Linux Consumption (`Y1`) plan that retires
+> September 30, 2028. It must be migrated and validated before use; see
+> [Functions hosting support](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions)
+> and the [AzureRM Linux Function App resource](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/linux_function_app).
+> It does not include application code, triggers, document parsing, or summary
+> generation. The following resources are intended by the sample:
+
+> The sample uses a storage account access key, leaves networking and access
+> controls to be reviewed, and does not connect Application Insights to the
+> separately declared Log Analytics workspace or configure Function telemetry.
+> Configure supported workspace-based monitoring and security before reuse.
+> Protect Terraform state and plans because they can contain sensitive keys.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/51809c83-47b5-44e0-b170-b7f22cd15975" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 700px;"/>
@@ -26,7 +39,7 @@
 ├────── variables.tf
 ├────── provider.tf
 ├────── terraform.tfvars
-├────── remote-storage.tf 
+├────── optional/remote-storage.tf
 ├────── outputs.tf
 ```
 
@@ -34,7 +47,7 @@
 - **variables.tf** `(Variable definitions)`: This file is used to define variables that can be used throughout your Terraform configuration. By using variables, you can make your configuration more flexible and reusable. For example, you can define variables for resource names, sizes, and other parameters that might change between environments.
 - **provider.tf** `(Provider configurations)`: Providers are plugins that Terraform uses to interact with cloud providers, SaaS providers, and other APIs. This file specifies the Azure provider and any necessary configuration for it, such as authentication details.
 - **terraform.tfvars** `(Variable values)`: This file contains the actual values for the variables defined in `variables.tf`. By separating variable definitions and values, you can easily switch between different sets of values for different environments (e.g., development, staging, production) without changing the main configuration files.
-- **remote-storage.tf** `(Remote state storage configuration)`: Terraform uses a state file to keep track of the resources it manages. This file configures remote state storage, which allows you to store the state file in a remote location (e.g., Azure Blob Storage). Remote state storage is crucial for collaboration and ensuring that the state file is not lost or corrupted.
+- **optional/remote-storage.tf** `(Remote state backend example)`: This file is in a subdirectory and is not automatically loaded when running Terraform in `src`. Configure an approved backend explicitly and protect state access before use.
 - **outputs.tf** `(Output values)`: This file defines the output values that Terraform should return after applying the configuration. Outputs are useful for displaying information about the resources created, such as resource IDs, connection strings, and other important details. They can also be used as inputs for other Terraform configurations or scripts.
 
 ## Resources 
@@ -43,12 +56,12 @@
 | :---------------------- | :-------------------------------------------------------------------------------------------- |
 | Azure Resource Group    | A logical container that organizes and manages all the related Azure resources.               |
 | Azure Blob Storage      | Stores input files (xlsx, csv, docs, pdfs) and output summary files.                          |
-| Azure Functions         | Executes serverless compute tasks to process the uploaded files and generate summaries.       |
-| Azure AI Services       | Provides text analytics and OCR capabilities to handle text data from docs and pdfs.          |
+| Azure Functions         | Intended to host code; no processing application is included.                               |
+| Document Intelligence   | A `FormRecognizer` account is declared; no document analysis or summarization code is provided. |
 | Azure Storage Account   | Manages Blob Storage and other storage services.                                               |
 | Azure Key Vault         | Stores and manages sensitive information such as connection strings and API keys.             |
-| Application Insights    | Monitors the performance and usage of the file processing tool.                                |
-| Log Analytics Workspace | Collects and analyzes log data from various sources.                                           |
+| Application Insights    | Declared separately; workspace connection and application telemetry are not configured.     |
+| Log Analytics Workspace | Declared separately; collection must be configured.                                          |
 
 ## How to execute it 
 
@@ -62,7 +75,9 @@ graph TD;
 ```
 
 > **Important**
-> Modify `terraform.tfvars` with your information, then run the following flow.
+> First migrate and validate the sample as described above. The commands below
+> illustrate a Terraform workflow, not a verified deployment. Use a dedicated
+> environment, review costs and permissions, and inspect the plan before apply.
 
 ### 1. Log in to Azure
 

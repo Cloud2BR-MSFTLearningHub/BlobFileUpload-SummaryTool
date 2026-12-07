@@ -1,5 +1,11 @@
 # Step 5: Set Up the Key Vault and Store Secrets/Keys
 
+> Prefer managed identity and Microsoft Entra authorization instead of storing
+> account keys where the service supports it. A vault does not automatically
+> grant your Function App access to secrets; configure the chosen authorization
+> model, least-privilege data-plane permissions, and network access. Create an
+> encryption key only when your architecture actually needs one.
+
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0f4abd63-dff3-4061-a578-71dd73646a2f" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 400px;"/>

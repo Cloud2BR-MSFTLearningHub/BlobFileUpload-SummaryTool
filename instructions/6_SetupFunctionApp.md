@@ -1,5 +1,12 @@
 # Step 6: Set Up the Function App and Develop
 
+> This step creates hosting only. The repository does not provide the
+> application code or blob trigger needed for file processing or summaries.
+> Python Functions run on Linux. For new serverless apps, evaluate Flex
+> Consumption; Linux Consumption retires September 30, 2028. Check
+> [supported runtimes and plans](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions)
+> and the [current portal instructions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-function-app-portal).
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/60371d79-6266-4dd3-884e-22ec5c90f4be" alt="Centered Image" style="border: 2px solid #4CAF50; border-radius: 5px; padding: 5px; width: 400px;"/>
 </div>
@@ -13,7 +20,7 @@
 
        <img width="550" alt="image" src="https://github.com/user-attachments/assets/0cafbbfb-dcce-454b-90a0-198a44642bd4" />
 
-3. **Select Hosting Plan**: Under `Hosting`, choose the `Consumption (Serverless)` plan for a pay-per-execution model, or select a different plan based on your needs.
+3. **Select Hosting Plan**: Select a plan appropriate for the runtime, networking, scaling, and cost requirements. Flex Consumption is an option for a new serverless app; check regional availability.
 
      <img width="550" alt="image" src="https://github.com/user-attachments/assets/7e69e7f2-7aea-474a-b7ee-334fac2b8244">
 
@@ -30,7 +37,7 @@
 
 5. **Configure Storage and Networking**:
    - **Storage Account**: Create a new storage account or use an existing one.
-   - **Operating System**: Choose between Windows or Linux.
+   - **Operating System**: Select a supported operating system for the chosen runtime; Python requires Linux.
    - **Plan Type**: Select the appropriate plan type for your Function App.
 6. **Monitoring**: Enable `Application Insights` to monitor your Function App, which helps in tracking performance and diagnosing issues.
 7. **Review and Create**:
@@ -45,5 +52,7 @@
 ## Create a Function
 
 - Once the Function App is created, navigate to it in the Azure portal.
-- Select `Functions` from the left-hand menu, then click `+ Add` to create a new function.
-- Choose a template (e.g., HTTP trigger) and configure the function settings.
+- Develop and deploy your own Python function and blob trigger using the
+  [Blob trigger quickstart](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-storage-blob-triggered-function).
+  Configure permissions, input validation, error handling, and output storage,
+  then test the complete workflow with approved data.

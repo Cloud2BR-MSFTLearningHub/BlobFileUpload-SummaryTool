@@ -1,13 +1,18 @@
 # E2E (End to End) Workflow: Overview 
 
+> **Conceptual workflow:** This repository does not contain the Function code,
+> blob trigger, extraction logic, summarization model, or output writer shown
+> below. Build and validate those components separately; the diagram is not a
+> description of an implemented end-to-end solution.
+
 <details markdown="1">
 <summary><b>List of references</b> (Click to expand)</summary>
 
-- [Quickstart: Azure AI Vision v3.2 GA Read](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/quickstarts-sdk/client-library?tabs=windows%2Cvisual-studio&pivots=programming-language-python)
+- [Azure Vision Image Analysis migration options](https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/migration-options) (Image Analysis retires September 25, 2028; evaluate Document Intelligence for OCR)
 - [Quickstart: Azure Blob Storage client library for Python](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python?tabs=managed-identity%2Croles-azure-portal%2Csign-in-azure-cli&pivots=blob-storage-quickstart-scratch)
 - [Create a function in Azure that's triggered by Blob storage](https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-storage-blob-triggered-function)
 - [Quickstart: Azure Key Vault secret client library for Python](https://learn.microsoft.com/en-us/azure/key-vault/secrets/quick-create-python?tabs=azure-cli)
-- [Azure Application Insights SDK for Python](https://learn.microsoft.com/en-us/python/api/overview/azure/application-insights?view=azure-python)
+- [Azure Monitor OpenTelemetry for Python](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable?tabs=python)
 - [Create a Log Analytics workspace](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/quick-create-workspace?tabs=azure-portal)
 - [Quickstart: Use the Azure portal to create a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/quick-create-portal)
 
